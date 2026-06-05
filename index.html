@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Symphorien Pyana | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Symphorien Pyana</a>
+      <button class="menu-toggle" aria-label="Open navigation menu" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Web Developer</p>
+          <h1>Hi, I’m Symphorien Pyana.</h1>
+          <p class="hero-text">I build modern, responsive web experiences for students, startups, and university initiatives in Kolkata, India.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Hire Me</a>
+          </div>
+          <div class="social-links">
+            <a class="button secondary" href="https://wa.me/919836292481?text=Hello%20from%20MDai!" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+            <a href="#contact" class="text-link">Email</a>
+            <a href="https://github.com/symphorien" target="_blank" rel="noreferrer" class="text-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/symphorien-pyana" target="_blank" rel="noreferrer" class="text-link">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-card profile-card">
+          <img class="profile-image" src="assets/images/ma photo.jpeg" alt="Symphorien Pyana profile picture" />
+          <div class="hero-card-inner">
+            <p class="hero-card-title">Featured Skills</p>
+            <ul>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript / ES6+</li>
+              <li>Responsive Web Design</li>
+              <li>UI/UX Polish</li>
+            </ul>
+            <div class="hero-stat">
+              <span>10+</span>
+              <p>Student projects delivered</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container section-heading">
+        <p class="section-label">About Me</p>
+        <h2>Crafting clean user-focused web experiences.</h2>
+      </div>
+      <div class="container about-grid">
+        <div>
+          <p>I am a web developer based in Kolkata, working with Agromwinda to elevate digital presence through clean design, accessible layouts, and fast interfaces. I enjoy collaborating with academic teams and turning ideas into polished websites.</p>
+          <p>My workflow blends design thinking with code discipline: responsive layouts, semantic HTML, modern CSS, and JavaScript interactions that feel intuitive and reliable.</p>
+        </div>
+        <div class="about-card">
+          <div>
+            <strong>Location</strong>
+            <p>Kolkata, India</p>
+          </div>
+          <div>
+            <strong>Role</strong>
+            <p>Web Developer</p>
+          </div>
+          <div>
+            <strong>Work</strong>
+            <p>Adamas University</p>
+          </div>
+          <div>
+            <strong>Focus</strong>
+            <p>Modern websites, responsive UI, campus initiatives</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="container section-heading">
+        <p class="section-label">Experience</p>
+        <h2>Professional and academic contributions.</h2>
+      </div>
+      <div class="container experience-grid">
+        <article class="experience-card">
+          <span class="badge">Adamas University</span>
+          <h3>Web Developer</h3>
+          <p>Developed websites and internal event pages for academic programs, improving usability and mobile experience for students</p>
+          <p class="experience-meta">2024 – Present · Kolkata</p>
+        </article>
+        <article class="experience-card">
+          <span class="badge">Campus Initiatives</span>
+          <h3>Student Project Mentor</h3>
+          <p>Guided student teams on front-end best practices, code quality, and responsive design for academic showcase projects.</p>
+          <p class="experience-meta">2023 – Present · Adamas University</p>
+        </article>
+        <article class="experience-card">
+          <span class="badge">Collaborative Builds</span>
+          <h3>Digital Campaign Support</h3>
+          <p>Partnered with student clubs and departments to create polished promo pages, email templates, and event landing experiences.</p>
+          <p class="experience-meta">2022 – Present · Kolkata</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container section-heading">
+        <p class="section-label">Projects</p>
+        <h2>Selected work and academic initiatives.</h2>
+      </div>
+      <div class="container project-grid">
+        <article class="project-card">
+          <img class="project-image" src="assets/images/project-portal.svg" alt="University event portal preview" />
+          <h3>University Event Portal</h3>
+          <p>A responsive event landing page with schedule, speaker profiles, and registration CTA designed for high student engagement.</p>
+          <span>HTML · CSS · JS</span>
+          <div class="project-links">
+            <a class="button secondary" href="https://example.com/university-event-portal" target="_blank" rel="noreferrer">Live Demo</a>
+            <a class="button primary" href="https://github.com/symphorien/event-portal" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img class="project-image" src="assets/images/project-club.svg" alt="Student club website preview" />
+          <h3>Student Club Website</h3>
+          <p>A polished digital home for university clubs featuring modern cards, mobile-first layout, and easy content updates.</p>
+          <span>Responsive design · accessibility</span>
+          <div class="project-links">
+            <a class="button secondary" href="https://example.com/student-club-website" target="_blank" rel="noreferrer">Live Demo</a>
+            <a class="button primary" href="https://github.com/symphorien/club-website" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img class="project-image" src="assets/images/project-portfolio.svg" alt="Portfolio site preview" />
+          <h3>Interactive Portfolio Site</h3>
+          <p>A sleek portfolio concept demonstrating layout transitions, animated elements, and clean typography.</p>
+          <span>JS interactions · CSS animations</span>
+          <div class="project-links">
+            <a class="button secondary" href="https://example.com/interactive-portfolio" target="_blank" rel="noreferrer">Live Demo</a>
+            <a class="button primary" href="https://github.com/symphorien/portfolio" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container section-heading">
+        <p class="section-label">Skills</p>
+        <h2>Tools I use to build strong web experiences.</h2>
+      </div>
+      <div class="container skills-grid">
+        <div class="skill-card">
+          <h3>Front-end</h3>
+          <p>HTML, CSS, JavaScript, Flexbox, Grid, responsive layouts</p>
+        </div>
+        <div class="skill-card">
+          <h3>Design</h3>
+          <p>UI/UX fundamentals, typography, color systems, usability</p>
+        </div>
+        <div class="skill-card">
+          <h3>Performance</h3>
+          <p>Fast-loading pages, clean code, smooth transitions, accessible interfaces</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container section-heading">
+        <p class="section-label">Contact</p>
+        <h2>Ready to build something together?</h2>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h3>Get in touch</h3>
+          <p>Whether you need a website for a campus event, academic program, or student project, I’m available to collaborate.</p>
+          <ul>
+            <li><strong>Location:</strong> Kolkata, India</li>
+            <li><strong>University:</strong> Adamas University</li>
+            <li><strong>Email:</strong> ssymphorienpyana@gmail.com</li>
+            <li><strong>Profiles:</strong> <a href="https://github.com/symphorienpya" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/symphorien-pyana" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="your@mail.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send message</button>
+          <p class="notice" id="formNotice"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Symphorien Pyana</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
